@@ -28,8 +28,15 @@ Examples follow the syntax documented in the main repo README. Found one that
 does not run on your version? [Open an issue](https://github.com/zoren-lang/examples/issues) -
 that is exactly how a young language gets better.
 
-## Contribute an example
-Small, runnable, commented. One concept per file. See [CONTRIBUTING.md](CONTRIBUTING.md).
+## 🤝 Contribute — feel free, through everything
+
+**Feel free to contribute through everything — PRs, feedback, issues, discussions, examples, and docs. Every contribution counts, big or small: a typo fix, a bug report, an idea, or a whole new feature.**
+
+- 📚 **Examples:** add a small, runnable, commented program — one concept per file. See [CONTRIBUTING.md](CONTRIBUTING.md).
+- 🔀 **PRs:** fix an example, improve comments, add a concept we are missing.
+- 🐛 **Issues:** an example does not run? [Open an issue](https://github.com/zoren-lang/examples/issues).
+- 💬 **Feedback & discussions:** [Discussions](https://github.com/zoren-lang/zoren/discussions) — tell us what you want to learn next.
+- 📖 **Docs:** clarify this README or the main [Zoren docs](https://github.com/zoren-lang/zoren).
 
 ## Links
 [Language](https://github.com/zoren-lang/zoren) · [Awesome Zoren](https://github.com/zoren-lang/awesome-zoren) ·
