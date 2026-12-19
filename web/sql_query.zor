@@ -1,0 +1,11 @@
+// sql_query.zor - bring a built-in plugin
+// Run: zoren run web/sql_query.zor
+bring sql_query_builder
+
+flow main() -> Int {
+    bind query = sql_select("users", "id, name")
+        |> sql_where_eq("status", "active")
+        |> sql_limit(25)
+    post(query)
+    deliver 0
+}

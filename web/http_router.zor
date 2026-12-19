@@ -1,0 +1,5 @@
+// http_router.zor - one line imports the router plugin
+// Explore it: zoren plugin info http_router
+bring http_router
+
+post("http_router loaded - see the main repo plugins/ folder for the full API")

@@ -1,0 +1,6 @@
+// collatz.zor - integer math with bitwise ops
+// Run: zoren run systems/collatz.zor
+bind n = 27
+bind masked = 0xFF & 0x0F
+post("collatz start = {n}")
+post("0xFF & 0x0F = {masked}")

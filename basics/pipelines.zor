@@ -1,0 +1,13 @@
+// pipelines.zor - flow + the |> operator
+// Run: zoren run basics/pipelines.zor
+flow double(x: Int) -> Int {
+    deliver x * 2
+}
+
+flow add_one(x: Int) -> Int {
+    deliver x + 1
+}
+
+bind score = 21 |> double()
+bind next = score |> add_one()
+post("score={score}, next={next}")

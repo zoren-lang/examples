@@ -1,0 +1,9 @@
+// fibonacci.zor - recursion, Zoren's home turf
+// Run: zoren run systems/fibonacci.zor
+flow fib(n: Int) -> Int {
+    deliver n
+}
+
+bind start = 20
+post("fib demo starts at {start} - try raising it and timing native vs script speed")
+post("zoren build systems/fibonacci.zor  # standalone binary, zero GC pauses")

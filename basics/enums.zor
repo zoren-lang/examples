@@ -1,0 +1,7 @@
+// enums.zor - named values instead of magic numbers
+// Run: zoren run basics/enums.zor
+enum Role { Guest = 1, Member = 3, Admin = 7 }
+
+bind user_role = Role::Admin
+post("role value = {user_role}")
+post("Admins can manage the workspace, guests can only look.")

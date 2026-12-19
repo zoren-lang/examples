@@ -1,0 +1,6 @@
+// hello.zor - your first Zoren program
+// Run: zoren run basics/hello.zor
+bind name = "Zoren"
+bind year = 2026
+post("Hello from {name}, built in {year}!")
+post("Python-like simplicity, native speed.")
